@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} | Didier Laket</title>
+  <meta name="description" content="Informations juridiques de Didier Laket">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="top"><a href="{{ '/' | relative_url }}">Didier Laket</a></header>
+  <main class="content">{{ content }}</main>
+  <footer class="bottom">
+    <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a>
+    <a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a>
+    <a href="{{ '/cgv-formations/' | relative_url }}">CGV</a>
+  </footer>
+</body>
+</html>

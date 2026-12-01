@@ -1,3 +1,9 @@
+---
+layout: default
+title: Politique de confidentialité
+permalink: /confidentialite/
+---
+
 # Politique de confidentialité
 
 > **Brouillon public en cours de finalisation.** Ce document contient des points restant à vérifier avant son utilisation comme texte juridique applicable.

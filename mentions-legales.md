@@ -1,3 +1,9 @@
+---
+layout: default
+title: Mentions légales
+permalink: /mentions-legales/
+---
+
 # Mentions légales
 
 > **Brouillon public en cours de vérification.** Les coordonnées de l’hébergeur technique de la plateforme de formation restent à confirmer.

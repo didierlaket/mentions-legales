@@ -1,3 +1,9 @@
+---
+layout: default
+title: Conditions générales de vente
+permalink: /cgv-formations/
+---
+
 # Conditions générales de vente des formations
 
 > **Brouillon public en cours de finalisation.** Ce document contient des points restant à vérifier avant son utilisation comme texte juridique applicable.
@@ -9,8 +15,6 @@
 **Contact :** contact@didierlaket.com · +33 7 49 29 91 14.
 
 **Site de vente :** formations.didierlaket.com.
-
-**Médiateur de la consommation :** [Nom, adresse postale et site internet du médiateur après adhésion].
 
 **Durée de fourniture pour chaque formation :** [À préciser selon les offres pour l’encadré de garantie ci-dessous].
 
@@ -82,9 +86,9 @@ Les contenus restent la propriété de leurs titulaires. L’achat donne un droi
 
 Les informations relatives au traitement des données personnelles et à l’exercice des droits sont présentées dans la politique de confidentialité des sites.
 
-## Réclamations et médiation
+## Réclamations
 
-Toute réclamation peut être envoyée à contact@didierlaket.com ou à l’adresse du vendeur. Après une réclamation écrite restée sans solution, le consommateur peut saisir gratuitement le médiateur indiqué au début des présentes conditions, selon les conditions légales. Il reste libre de saisir les juridictions compétentes.
+Toute réclamation peut être envoyée à contact@didierlaket.com ou à l’adresse du vendeur. Le consommateur reste libre de saisir les juridictions compétentes.
 
 ## Formulaire de rétractation
 
