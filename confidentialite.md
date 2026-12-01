@@ -35,7 +35,7 @@ Les informations nécessaires à une commande ou à une demande sont indiquées 
 
 ## Destinataires
 
-Les données sont accessibles à Didier Muhire et aux prestataires nécessaires à leur traitement : Contabo pour l’hébergement du site, Systeme.io pour la vente et l’espace de formation, MailerLite pour la newsletter, Stripe pour le paiement, PostHog et Umami pour la mesure d’audience, Cloudflare pour des fonctions techniques ou de mesure, ainsi que Google et YouTube pour les services et vidéos intégrés.
+Les données sont accessibles à Didier Muhire et aux prestataires nécessaires à leur traitement : Contabo pour l’hébergement du site, Systeme.io pour la vente et l’espace de formation, MailerLite pour la newsletter, Stripe pour le paiement, les outils de mesure d’audience indiqués ci-dessus, Cloudflare pour des fonctions techniques ou de mesure, ainsi que Google et YouTube pour les services et vidéos intégrés.
 
 Les prestataires reçoivent uniquement les données nécessaires aux services qu’ils fournissent. Les autorités et conseils habilités peuvent également recevoir certaines données lorsqu’une obligation légale ou la défense d’un droit le justifie.
 
