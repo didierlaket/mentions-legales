@@ -22,3 +22,5 @@ Téléphone : +49 89 356 471 771.
 La plateforme de formation est hébergée via **Systeme.io**, exploité par **ITACWT Limited**, 2 Cruise Park Rise, Tyrrelstown, Dublin 15, Irlande.
 
 Téléphone : +353 87 202 4901.
+
+Selon la politique de confidentialité de Systeme.io, ses serveurs sont hébergés par Amazon Web Services en Irlande.

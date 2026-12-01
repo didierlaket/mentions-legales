@@ -43,7 +43,7 @@ Les prestataires reçoivent uniquement les données nécessaires aux services qu
 
 Les sites utilisent des outils techniques, de sécurité et de mesure d’audience. Certains services externes, dont les vidéos intégrées, peuvent aussi utiliser des traceurs ou recevoir des données techniques. Les traceurs strictement nécessaires peuvent être utilisés sans consentement lorsque les conditions légales sont remplies. Les autres nécessitent votre accord préalable.
 
-Vous pouvez accepter ou refuser les traceurs soumis au consentement et retirer votre accord à tout moment. Le refus doit être aussi simple que l’acceptation.
+Lorsque des traceurs nécessitent votre consentement, vous pouvez le refuser ou le retirer à tout moment.
 
 ## Vos droits
 
