@@ -16,6 +16,8 @@ permalink: /cgv-formations/
 
 **Site de vente :** formations.didierlaket.com.
 
+**Médiateur de la consommation :** Société Médiation Professionnelle (SMP). Demande d’adhésion en cours ; le dispositif n’est pas encore confirmé. [Grille tarifaire](https://www.mediateur-consommation-smp.fr/grille-tarifaire/).
+
 **Durée de fourniture pour chaque formation :** [À préciser selon les offres pour l’encadré de garantie ci-dessous].
 
 ## Formations et commande
