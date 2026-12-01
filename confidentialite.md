@@ -1,0 +1,52 @@
+# Politique de confidentialité
+
+> **Brouillon public en cours de finalisation.** Ce document contient des points restant à vérifier avant son utilisation comme texte juridique applicable.
+
+Cette politique concerne les sites didierlaket.com et formations.didierlaket.com.
+
+## Responsable et informations utiles
+
+**Responsable :** Didier Muhire, entrepreneur individuel, 173 rue de Courcelles, 75017 Paris, France.
+
+**Contact :** contact@didierlaket.com.
+
+**Durées de conservation des données de contact, de newsletter, de commande, de compte, de sécurité et de mesure d’audience :** [À compléter selon les durées réellement appliquées]. Les factures et pièces comptables concernées sont conservées dix ans.
+
+**Transferts hors de l’Espace économique européen :** [À compléter après vérification des prestataires concernés, des pays, des garanties applicables et des moyens d’en obtenir copie].
+
+**Cookies et autres traceurs :** [À compléter après vérification des traceurs effectivement utilisés, leur durée et le moyen de modifier ses choix lorsque le consentement est requis].
+
+**Outils de mesure d’audience :** PostHog Cloud EU et Umami.
+
+## Utilisation de vos données
+
+Nous utilisons les données que vous nous communiquez et certaines données techniques pour :
+
+| Utilisation | Données concernées | Base juridique |
+| --- | --- | --- |
+| Répondre à une demande | Coordonnées et contenu de votre message | Mesures précontractuelles lorsque la demande concerne un achat ; intérêt légitime à répondre aux autres demandes |
+| Envoyer la newsletter | Adresse email, prénom éventuel et preuve d’inscription | Consentement |
+| Traiter une commande et donner accès aux formations | Identité, coordonnées, commande, facturation, compte et progression | Exécution du contrat |
+| Tenir la comptabilité | Factures et pièces justificatives | Obligation légale |
+| Protéger les sites et les paiements | Données techniques et informations nécessaires à la sécurité | Intérêt légitime à protéger les sites et prévenir les abus |
+| Mesurer l’audience et les performances | Pages consultées et données techniques selon les outils utilisés | Consentement lorsque celui-ci est requis ; intérêt légitime pour les traitements qui peuvent légalement reposer sur cette base |
+
+Les informations nécessaires à une commande ou à une demande sont indiquées lors de leur collecte. Sans ces informations, la commande ou la demande ne peut pas être traitée.
+
+## Destinataires
+
+Les données sont accessibles à Didier Muhire et aux prestataires nécessaires à leur traitement : Contabo pour l’hébergement du site, Systeme.io pour la vente et l’espace de formation, MailerLite pour la newsletter, Stripe pour le paiement, PostHog et Umami pour la mesure d’audience, Cloudflare pour des fonctions techniques ou de mesure, ainsi que Google et YouTube pour les services et vidéos intégrés.
+
+Les prestataires reçoivent uniquement les données nécessaires aux services qu’ils fournissent. Les autorités et conseils habilités peuvent également recevoir certaines données lorsqu’une obligation légale ou la défense d’un droit le justifie.
+
+## Cookies et autres traceurs
+
+Les sites utilisent des outils techniques, de sécurité et de mesure d’audience. Certains services externes, dont les vidéos intégrées, peuvent aussi utiliser des traceurs ou recevoir des données techniques. Les traceurs strictement nécessaires peuvent être utilisés sans consentement lorsque les conditions légales sont remplies. Les autres nécessitent votre accord préalable.
+
+Vous pouvez accepter ou refuser les traceurs soumis au consentement et retirer votre accord à tout moment. Le refus doit être aussi simple que l’acceptation.
+
+## Vos droits
+
+Selon les conditions prévues par la réglementation, vous pouvez demander l’accès à vos données, leur rectification, leur effacement ou la limitation de leur utilisation, vous opposer à certains traitements, demander la portabilité des données concernées et définir des directives relatives à vos données après votre décès. Vous pouvez retirer votre consentement à tout moment, sans effet sur les traitements déjà effectués.
+
+Pour exercer vos droits : contact@didierlaket.com. Vous pouvez aussi vous désinscrire de la newsletter avec le lien présent dans chaque email et adresser une réclamation à la [CNIL](https://www.cnil.fr/fr/plaintes).
