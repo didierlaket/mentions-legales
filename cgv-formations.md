@@ -16,8 +16,6 @@ permalink: /cgv-formations/
 
 **Site de vente :** formations.didierlaket.com.
 
-**Médiateur de la consommation :** Société Médiation Professionnelle (SMP). Demande d’adhésion en cours ; le dispositif n’est pas encore confirmé. [Grille tarifaire](https://www.mediateur-consommation-smp.fr/grille-tarifaire/).
-
 **Durée de fourniture pour chaque formation :** [À préciser selon les offres pour l’encadré de garantie ci-dessous].
 
 ## Formations et commande
@@ -88,9 +86,15 @@ Les contenus restent la propriété de leurs titulaires. L’achat donne un droi
 
 Les informations relatives au traitement des données personnelles et à l’exercice des droits sont présentées dans la politique de confidentialité des sites.
 
-## Réclamations
+## Litige et médiation de la consommation
 
-Toute réclamation peut être envoyée à contact@didierlaket.com ou à l’adresse du vendeur. Le consommateur reste libre de saisir les juridictions compétentes.
+En cas de litige entre le Client et l’entreprise, ceux-ci s’efforceront de le résoudre à l’amiable. Le Client adressera une réclamation écrite à contact@didierlaket.com ou à l’adresse du professionnel indiquée ci-dessus.
+
+À défaut d’accord amiable ou en l’absence de réponse du professionnel dans un délai raisonnable d’un (1) mois, le Client consommateur au sens de l’article L. 612-2 du Code de la consommation a la possibilité de saisir gratuitement, si un désaccord subsiste, le médiateur compétent inscrit sur la liste des médiateurs établie par la Commission d’évaluation et de contrôle de la médiation de la consommation en application de l’article L. 615-1 du Code de la consommation, à savoir :
+
+**La Société Médiation Professionnelle**  
+[www.mediateur-consommation-smp.fr](https://www.mediateur-consommation-smp.fr/)  
+Alteritae, 5 rue Salvaing, 12000 Rodez
 
 ## Formulaire de rétractation
 
