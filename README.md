@@ -1,6 +1,6 @@
 # Informations juridiques de Didier Laket
 
-Ces documents concernent didierlaket.com et formations.didierlaket.com. Ils sont en cours de finalisation.
+Ces documents concernent didierlaket.com et formations.didierlaket.com.
 
 - [Mentions légales](mentions-legales.md)
 - [Politique de confidentialité](confidentialite.md)

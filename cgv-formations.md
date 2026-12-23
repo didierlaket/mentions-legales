@@ -6,8 +6,6 @@ permalink: /cgv-formations/
 
 # Conditions générales de vente des formations
 
-> **Brouillon public en cours de finalisation.** Ce document contient des points restant à vérifier avant son utilisation comme texte juridique applicable.
-
 ## Vendeur et informations utiles
 
 **Vendeur :** Didier Muhire, entrepreneur individuel, 173 rue de Courcelles, 75017 Paris, France. SIREN 839971330, immatriculé au Registre national des entreprises.

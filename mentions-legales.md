@@ -6,8 +6,6 @@ permalink: /mentions-legales/
 
 # Mentions légales
 
-> **Brouillon public en cours de vérification.** Les coordonnées de l’hébergeur technique de la plateforme de formation restent à confirmer.
-
 Les sites **didierlaket.com** et **formations.didierlaket.com** sont édités par **Didier Muhire, entrepreneur individuel (EI)**.
 
 - Adresse professionnelle : 173 rue de Courcelles, 75017 Paris, France.
