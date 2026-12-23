@@ -14,11 +14,17 @@ Cette politique concerne les sites didierlaket.com et formations.didierlaket.com
 
 **Contact :** contact@didierlaket.com.
 
-**Durées de conservation des données de contact, de newsletter, de commande, de compte, de sécurité et de mesure d’audience :** [À compléter selon les durées réellement appliquées]. Les factures et pièces comptables concernées sont conservées dix ans.
+**Durées de conservation :**
 
-**Transferts hors de l’Espace économique européen :** [À compléter après vérification des prestataires concernés, des pays, des garanties applicables et des moyens d’en obtenir copie].
+- Newsletter et prospects : jusqu’à la désinscription ou, à défaut, trois ans après le dernier contact venant de la personne.
+- Demandes reçues par email : trois ans après le dernier échange.
+- Clients et compte de formation : pendant la durée de l’accès, puis trois ans après sa fin.
+- Factures et pièces comptables : dix ans.
+- Demandes d’opposition : trois ans au minimum, afin de les respecter.
 
-**Cookies et autres traceurs :** [À compléter après vérification des traceurs effectivement utilisés, leur durée et le moyen de modifier ses choix lorsque le consentement est requis].
+**Transferts hors de l’Espace économique européen :** certains prestataires, notamment Stripe, Cloudflare et Senja, peuvent traiter des données aux États-Unis. Selon le prestataire, ces transferts s’appuient sur le cadre de protection des données UE-États-Unis (Data Privacy Framework) ou sur les clauses contractuelles types de la Commission européenne. Une copie des garanties applicables peut être demandée à contact@didierlaket.com.
+
+**Cookies et autres traceurs :** les outils de mesure d’audience PostHog et Umami sont utilisés sans cookies. Systeme.io dépose un cookie technique sur le site de vente. Stripe dépose les cookies __stripe_mid et __stripe_sid, qui servent à sécuriser les paiements et à prévenir la fraude. Le widget d’avis Senja enregistre un identifiant dans le navigateur.
 
 **Outils de mesure d’audience :** PostHog Cloud EU et Umami.
 
@@ -39,7 +45,7 @@ Les informations nécessaires à une commande ou à une demande sont indiquées 
 
 ## Destinataires
 
-Les données sont accessibles à Didier Muhire et aux prestataires nécessaires à leur traitement : Contabo pour l’hébergement du site, Systeme.io pour la vente et l’espace de formation, MailerLite pour la newsletter, Stripe pour le paiement, les outils de mesure d’audience indiqués ci-dessus, Cloudflare pour des fonctions techniques ou de mesure, ainsi que Google et YouTube pour les services et vidéos intégrés.
+Les données sont accessibles à Didier Muhire et aux prestataires nécessaires à leur traitement : Contabo pour l’hébergement du site, Systeme.io pour la vente, l’espace de formation et la newsletter, Stripe pour le paiement, Senja pour l’affichage des avis clients, les outils de mesure d’audience indiqués ci-dessus, Cloudflare pour des fonctions techniques ou de mesure, ainsi que Google et YouTube pour les services et vidéos intégrés.
 
 Les prestataires reçoivent uniquement les données nécessaires aux services qu’ils fournissent. Les autorités et conseils habilités peuvent également recevoir certaines données lorsqu’une obligation légale ou la défense d’un droit le justifie.
 

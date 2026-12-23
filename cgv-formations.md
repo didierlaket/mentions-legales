@@ -14,7 +14,7 @@ permalink: /cgv-formations/
 
 **Site de vente :** formations.didierlaket.com.
 
-**Durée de fourniture pour chaque formation :** [À préciser selon les offres pour l’encadré de garantie ci-dessous].
+**Durée d’accès :** sauf indication contraire sur la page de l’offre, l’accès aux formations est un accès à vie : il n’a pas de date de fin. Si le vendeur arrête son activité ou ferme la plateforme, il prévient les clients par email au moins 30 jours à l’avance et met gratuitement à leur disposition un autre moyen d’accéder aux formations achetées ou de les télécharger. Cet engagement porte sur les vidéos et les ressources de la formation. Il prend fin en cas de remboursement. Il ne limite pas les garanties légales.
 
 ## Formations et commande
 
@@ -22,7 +22,7 @@ Les présentes conditions s’appliquent aux formations et ressources numérique
 
 Avant de commander, le client peut vérifier et corriger sa commande et consulter les présentes conditions. Le bouton de commande indique l’obligation de paiement. La commande est confirmée par email sur un support durable.
 
-Les prix sont indiqués en euros et correspondent au montant total à payer annoncé avant la commande. Le paiement s’effectue avec les moyens proposés sur la page de commande. Les échéances d’un éventuel paiement fractionné sont précisées avant l’achat.
+Les prix sont indiqués en euros et correspondent au montant total à payer annoncé avant la commande. TVA non applicable, article 293 B du Code général des impôts. Le paiement s’effectue avec les moyens proposés sur la page de commande. Les échéances d’un éventuel paiement fractionné sont précisées avant l’achat.
 
 Pour les clients professionnels, tout retard de paiement entraîne des pénalités au taux de trois fois le taux d’intérêt légal ainsi qu’une indemnité forfaitaire de 40 euros pour frais de recouvrement. Une indemnisation complémentaire peut être demandée sur justification si les frais exposés dépassent ce montant.
 
@@ -32,13 +32,13 @@ Les instructions d’accès sont envoyées à l’adresse email communiquée lor
 
 Le consommateur dispose de 14 jours à compter de la conclusion du contrat pour se rétracter, sans donner de motif. Pour les formations vendues selon ces conditions, l’accès immédiat ne supprime pas ce droit.
 
-Pour se rétracter, il peut envoyer une déclaration claire à contact@didierlaket.com ou à l’adresse du vendeur. Il peut utiliser le formulaire ci-dessous sans y être obligé. Fonctionnalité de rétractation en ligne : [adresse à ajouter après mise en place et vérification].
+Pour se rétracter, il peut envoyer une déclaration claire à contact@didierlaket.com ou à l’adresse du vendeur. Il peut utiliser le formulaire ci-dessous sans y être obligé.
 
 Le remboursement intervient au plus tard dans les 14 jours suivant la réception de la demande, par le même moyen de paiement, sauf accord exprès pour un autre moyen sans frais.
 
 ## Garantie commerciale
 
-Certaines offres peuvent prévoir une garantie de remboursement de 30 jours. Lorsqu’elle existe, ses conditions sont précisées sur la page de l’offre avant l’achat. Elle s’ajoute au droit de rétractation et aux garanties légales.
+Certaines offres peuvent prévoir une garantie de remboursement de 30 jours. Ses conditions varient selon la formation : lorsqu’elle existe, elles sont précisées sur la page de l’offre avant l’achat. Elle s’ajoute au droit de rétractation et aux garanties légales.
 
 ## Garanties légales
 
@@ -46,9 +46,9 @@ Le consommateur bénéficie des garanties légales applicables aux contenus et s
 
 ### Garantie légale de conformité pour une fourniture continue
 
-> Le consommateur a droit à la mise en œuvre de la garantie légale de conformité en cas d'apparition d'un défaut de conformité durant un délai de [durée de fourniture applicable] à compter de la fourniture du contenu numérique ou du service numérique. Durant ce délai, le consommateur n'est tenu d'établir que l'existence du défaut de conformité et non la date d'apparition de celui-ci.
+> Le consommateur a droit à la mise en œuvre de la garantie légale de conformité en cas d'apparition d'un défaut de conformité durant la durée d’accès définie ci-dessus, à compter de la fourniture du contenu numérique ou du service numérique. Durant ce délai, le consommateur n'est tenu d'établir que l'existence du défaut de conformité et non la date d'apparition de celui-ci.
 >
-> La garantie légale de conformité emporte obligation de fournir toutes les mises à jour nécessaires au maintien de la conformité du contenu numérique ou du service numérique durant [durée de fourniture applicable].
+> La garantie légale de conformité emporte obligation de fournir toutes les mises à jour nécessaires au maintien de la conformité du contenu numérique ou du service numérique durant la durée d’accès définie ci-dessus.
 >
 > La garantie légale de conformité donne au consommateur droit à la mise en conformité du contenu numérique ou du service numérique sans retard injustifié suivant sa demande, sans frais et sans inconvénient majeur pour lui.
 >
